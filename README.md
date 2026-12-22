@@ -2,7 +2,7 @@
 
 Replication of one claim from Shumailov et al., "AI models collapse when trained on recursively generated data", *Nature* 631, 755–759 (2024), [doi:10.1038/s41586-024-07566-y](https://doi.org/10.1038/s41586-024-07566-y).
 
-Yassine Blali and [teammate name], College of Computing, UM6P, December 2026.
+Yassine Blali and Mohamed Aymane Bourich, College of Computing, UM6P, December 2026.
 
 ## The claim
 
