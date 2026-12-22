@@ -1,0 +1,7 @@
+condition,seed,model_gen,train_blocks,real_frac,best_epoch,val_ppl,test_ppl
+replace0_e5_sample,0,0,9486,1.0,3,36.397,35.899
+replace0_e5_sample,0,1,9486,0.0,3,50.073,49.788
+replace0_e5_sample,0,2,9486,0.0,2,53.014,52.636
+replace0_e5_sample,0,3,9486,0.0,2,55.354,54.959
+replace0_e5_sample,0,4,9486,0.0,2,56.883,56.503
+replace0_e5_sample,0,5,9486,0.0,2,58.169,57.9

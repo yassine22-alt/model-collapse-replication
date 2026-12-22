@@ -1,0 +1,7 @@
+condition,seed,model_gen,train_blocks,real_frac,best_epoch,val_ppl,test_ppl
+accumulate_e5,0,0,9486,1.0,3,36.397,35.899
+accumulate_e5,0,1,18972,0.5,2,37.541,37.102
+accumulate_e5,0,2,28458,0.3333,2,38.101,37.608
+accumulate_e5,0,3,37944,0.25,1,38.712,38.251
+accumulate_e5,0,4,47430,0.2,1,39.025,38.566
+accumulate_e5,0,5,56916,0.1667,1,38.968,38.54

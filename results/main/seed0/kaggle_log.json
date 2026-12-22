@@ -1,0 +1,213 @@
+[{"stream_name":"stderr","time":7.285004719,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.28507193,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.248567928,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.248593747,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.248598787,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.248603111,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.841948367,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.841974737,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.841979207,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.841982853,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.958213901,"data":"Writing /kaggle/working/collapse.py\n"}
+,{"stream_name":"stdout","time":9.969601769,"data":"Writing /kaggle/working/plot_results.py\n"}
+,{"stream_name":"stdout","time":17.185368561,"data":"GPUs: 2 ['Tesla T4', 'Tesla T4']\n"}
+,{"stream_name":"stdout","time":145.68474543600001,"data":"11:55:04 device cuda, amp torch.float16\n"}
+,{"stream_name":"stdout","time":145.684797956,"data":"11:55:13 blocks: train 758, validation 3922, test 4494\n"}
+,{"stream_name":"stdout","time":145.684804618,"data":"11:55:13 [replace0_e5 seed0] training model 0 on real data (758 blocks, 1 epochs)\n"}
+,{"stream_name":"stdout","time":145.684809714,"data":"11:55:30     epoch 1/1  train_loss 4.627  val_ppl 72.54  (12s)\n"}
+,{"stream_name":"stdout","time":145.684814026,"data":"11:55:40 [replace0_e5 seed0] model 0 test ppl 71.79\n"}
+,{"stream_name":"stdout","time":145.684818263,"data":"11:55:40 [replace0_e5 seed0] generating data with model 0 (beam)\n"}
+,{"stream_name":"stdout","time":145.684822432,"data":"11:55:46     generated 128/758  (20.9 blocks/s, ETA 0.5 min)\n"}
+,{"stream_name":"stdout","time":145.684826507,"data":"11:56:18 [replace0_e5 seed0] training model 1 on 758 blocks (real share 0.00)\n"}
+,{"stream_name":"stdout","time":145.684830744,"data":"11:56:30     epoch 1/1  train_loss 1.613  val_ppl 102.81  (12s)\n"}
+,{"stream_name":"stdout","time":145.684834867,"data":"11:56:42 [replace0_e5 seed0] model 1 test ppl 101.98\n"}
+,{"stream_name":"stdout","time":145.684839032,"data":"11:56:42 [replace0_e5 seed0] done -\u003e selfcheck_runs/replace0_e5/seed0/results.csv\n"}
+,{"stream_name":"stdout","time":145.684843686,"data":" Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":145.684848036,"data":"\n"}
+,{"stream_name":"stdout","time":145.68485196,"data":"Generating test split:   0%|          | 0/4358 [00:00\u003c?, ? examples/s]\n"}
+,{"stream_name":"stdout","time":145.684861785,"data":"Generating test split: 100%|██████████| 4358/4358 [00:00\u003c00:00, 48072.95 examples/s]\n"}
+,{"stream_name":"stdout","time":145.684874476,"data":"\n"}
+,{"stream_name":"stdout","time":145.684876841,"data":"Generating train split:   0%|          | 0/36718 [00:00\u003c?, ? examples/s]\n"}
+,{"stream_name":"stdout","time":145.684879101,"data":"Generating train split: 100%|██████████| 36718/36718 [00:00\u003c00:00, 724934.12 examples/s]\n"}
+,{"stream_name":"stdout","time":145.684881552,"data":"\n"}
+,{"stream_name":"stdout","time":145.684883625,"data":"Generating validation split:   0%|          | 0/3760 [00:00\u003c?, ? examples/s]\n"}
+,{"stream_name":"stdout","time":145.684885999,"data":"Generating validation split: 100%|██████████| 3760/3760 [00:00\u003c00:00, 678684.13 examples/s]\n"}
+,{"stream_name":"stdout","time":145.684888401,"data":"\n"}
+,{"stream_name":"stdout","time":145.684890465,"data":"Loading weights:   0%|          | 0/197 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":145.684892709,"data":"Loading weights:   1%|          | 1/197 [00:00\u003c00:23,  8.21it/s]\n"}
+,{"stream_name":"stdout","time":145.684894917,"data":"Loading weights: 100%|██████████| 197/197 [00:00\u003c00:00, 1138.01it/s]\n"}
+,{"stream_name":"stdout","time":145.684897255,"data":"\n"}
+,{"stream_name":"stdout","time":145.684899338,"data":"Loading weights:   0%|          | 0/197 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":145.684901536,"data":"Loading weights:   1%|          | 1/197 [00:00\u003c00:30,  6.39it/s]\n"}
+,{"stream_name":"stdout","time":145.684903767,"data":"Loading weights: 100%|██████████| 197/197 [00:00\u003c00:00, 1055.13it/s]\n"}
+,{"stream_name":"stdout","time":145.684906153,"data":"\n"}
+,{"stream_name":"stdout","time":145.684908366,"data":"self-check passed\n"}
+,{"stream_name":"stdout","time":145.8623101,"data":"started: python collapse.py --condition replace0_e5 --seed 0 --gens 9 --data-frac 1.0 --out runs_gpu0\n"}
+,{"stream_name":"stdout","time":145.862342476,"data":"started: python collapse.py --condition replace10_e10 --seed 0 --gens 9 --data-frac 1.0 --out runs_gpu1\n"}
+,{"stream_name":"stdout","time":1045.902845683,"data":"--- 0.3 h elapsed\n"}
+,{"stream_name":"stdout","time":1045.902883535,"data":"  GPU 0: 12:11:14     generated 128/37946  (19.8 blocks/s, ETA 31.8 min)\n"}
+,{"stream_name":"stdout","time":1045.902888894,"data":"  GPU 1: 12:09:14     epoch 4/10  train_loss 3.196  val_ppl 34.51  (187s)\n"}
+,{"stream_name":"stdout","time":1945.90531114,"data":"--- 0.5 h elapsed\n"}
+,{"stream_name":"stdout","time":1945.905347104,"data":"  GPU 0: 12:26:07     generated 18048/37946  (20.1 blocks/s, ETA 16.5 min)\n"}
+,{"stream_name":"stdout","time":1945.905353035,"data":"  GPU 1: 12:24:46     epoch 9/10  train_loss 2.802  val_ppl 37.18  (187s)\n"}
+,{"stream_name":"stdout","time":2845.90464582,"data":"--- 0.8 h elapsed\n"}
+,{"stream_name":"stdout","time":2845.9046783,"data":"  GPU 0: 12:41:00     generated 35968/37946  (20.1 blocks/s, ETA 1.6 min)\n"}
+,{"stream_name":"stdout","time":2845.904683746,"data":"  GPU 1: 12:39:59     generated 12928/37946  (18.2 blocks/s, ETA 23.0 min)\n"}
+,{"stream_name":"stdout","time":3745.905132216,"data":"--- 1.0 h elapsed\n"}
+,{"stream_name":"stdout","time":3745.905198436,"data":"  GPU 0: 12:55:15     epoch 4/5  train_loss 0.967  val_ppl 67.64  (164s)\n"}
+,{"stream_name":"stdout","time":3745.905204768,"data":"  GPU 1: 12:56:26     generated 30848/37946  (18.2 blocks/s, ETA 6.5 min)\n"}
+,{"stream_name":"stdout","time":4645.906250471,"data":"--- 1.3 h elapsed\n"}
+,{"stream_name":"stdout","time":4645.906285108,"data":"  GPU 0: 13:11:12     generated 15488/37946  (19.8 blocks/s, ETA 18.9 min)\n"}
+,{"stream_name":"stdout","time":4645.906300938,"data":"  GPU 1: 13:11:06     epoch 2/10  train_loss 1.349  val_ppl 41.13  (185s)\n"}
+,{"stream_name":"stdout","time":5545.907140674,"data":"--- 1.5 h elapsed\n"}
+,{"stream_name":"stdout","time":5545.907186437,"data":"  GPU 0: 13:26:16     generated 33408/37946  (19.8 blocks/s, ETA 3.8 min)\n"}
+,{"stream_name":"stdout","time":5545.907192245,"data":"  GPU 1: 13:26:28     epoch 7/10  train_loss 1.054  val_ppl 46.12  (185s)\n"}
+,{"stream_name":"stdout","time":6445.909008452,"data":"--- 1.8 h elapsed\n"}
+,{"stream_name":"stdout","time":6445.909056105,"data":"  GPU 0: 13:39:56     epoch 3/5  train_loss 1.385  val_ppl 55.44  (164s)\n"}
+,{"stream_name":"stdout","time":6445.909062256,"data":"  GPU 1: 13:40:47     generated 5248/37946  (17.9 blocks/s, ETA 30.4 min)\n"}
+,{"stream_name":"stdout","time":7345.909569392,"data":"--- 2.0 h elapsed\n"}
+,{"stream_name":"stdout","time":7345.909601237,"data":"  GPU 0: 13:56:28     generated 12928/37946  (19.8 blocks/s, ETA 21.0 min)\n"}
+,{"stream_name":"stdout","time":7345.909606857,"data":"  GPU 1: 13:55:06     generated 20608/37946  (17.9 blocks/s, ETA 16.1 min)\n"}
+,{"stream_name":"stdout","time":8245.90985042,"data":"--- 2.3 h elapsed\n"}
+,{"stream_name":"stdout","time":8245.909890695,"data":"  GPU 0: 14:11:32     generated 30848/37946  (19.8 blocks/s, ETA 6.0 min)\n"}
+,{"stream_name":"stdout","time":8245.909896166,"data":"  GPU 1: 14:09:24     generated 35968/37946  (17.9 blocks/s, ETA 1.8 min)\n"}
+,{"stream_name":"stdout","time":9145.910901357,"data":"--- 2.5 h elapsed\n"}
+,{"stream_name":"stdout","time":9145.910942896,"data":"  GPU 0: 14:24:35     epoch 2/5  train_loss 2.001  val_ppl 52.91  (163s)\n"}
+,{"stream_name":"stdout","time":9145.910948281,"data":"  GPU 1: 14:25:31     epoch 4/10  train_loss 1.468  val_ppl 39.33  (183s)\n"}
+,{"stream_name":"stdout","time":10045.913945612,"data":"--- 2.8 h elapsed\n"}
+,{"stream_name":"stdout","time":10045.913982171,"data":"  GPU 0: 14:41:40     generated 10368/37946  (19.8 blocks/s, ETA 23.2 min)\n"}
+,{"stream_name":"stdout","time":10045.913988408,"data":"  GPU 1: 14:40:47     epoch 9/10  train_loss 1.218  val_ppl 45.34  (183s)\n"}
+,{"stream_name":"stdout","time":10945.913107024,"data":"--- 3.0 h elapsed\n"}
+,{"stream_name":"stdout","time":10945.913153015,"data":"  GPU 0: 14:56:43     generated 28288/37946  (19.8 blocks/s, ETA 8.1 min)\n"}
+,{"stream_name":"stdout","time":10945.913158645,"data":"  GPU 1: 14:56:09     generated 12928/37946  (17.9 blocks/s, ETA 23.3 min)\n"}
+,{"stream_name":"stdout","time":11845.9143775,"data":"--- 3.3 h elapsed\n"}
+,{"stream_name":"stdout","time":11845.914412694,"data":"  GPU 0: 15:09:13     epoch 1/5  train_loss 2.224  val_ppl 53.27  (164s)\n"}
+,{"stream_name":"stdout","time":11845.914419153,"data":"  GPU 1: 15:10:30     generated 28288/37946  (17.9 blocks/s, ETA 9.0 min)\n"}
+,{"stream_name":"stdout","time":12745.914371449,"data":"--- 3.5 h elapsed\n"}
+,{"stream_name":"stdout","time":12745.914413964,"data":"  GPU 0: 15:24:48     generated 5248/37946  (19.8 blocks/s, ETA 27.5 min)\n"}
+,{"stream_name":"stdout","time":12745.914419675,"data":"  GPU 1: 15:24:33     epoch 1/10  train_loss 2.095  val_ppl 38.27  (184s)\n"}
+,{"stream_name":"stdout","time":13645.916723687,"data":"--- 3.8 h elapsed\n"}
+,{"stream_name":"stdout","time":13645.916758597,"data":"  GPU 0: 15:39:51     generated 23168/37946  (19.8 blocks/s, ETA 12.4 min)\n"}
+,{"stream_name":"stdout","time":13645.916763801,"data":"  GPU 1: 15:39:55     epoch 6/10  train_loss 1.630  val_ppl 40.06  (184s)\n"}
+,{"stream_name":"stdout","time":14545.917001466,"data":"--- 4.0 h elapsed\n"}
+,{"stream_name":"stdout","time":14545.917043273,"data":"  GPU 0: 15:56:35     epoch 1/5  train_loss 2.029  val_ppl 53.83  (163s)\n"}
+,{"stream_name":"stdout","time":14545.917057727,"data":"  GPU 1: 15:54:58     generated 2688/37946  (17.9 blocks/s, ETA 32.9 min)\n"}
+,{"stream_name":"stdout","time":15445.919393356,"data":"--- 4.3 h elapsed\n"}
+,{"stream_name":"stdout","time":15445.919475135,"data":"  GPU 0: 16:09:51     generated 2688/37946  (19.8 blocks/s, ETA 29.6 min)\n"}
+,{"stream_name":"stdout","time":15445.919481992,"data":"  GPU 1: 16:11:44     generated 20608/37946  (17.8 blocks/s, ETA 16.2 min)\n"}
+,{"stream_name":"stdout","time":16345.918390665,"data":"--- 4.5 h elapsed\n"}
+,{"stream_name":"stdout","time":16345.918447367,"data":"  GPU 0: 16:24:54     generated 20608/37946  (19.8 blocks/s, ETA 14.6 min)\n"}
+,{"stream_name":"stdout","time":16345.91845354,"data":"  GPU 1: 16:26:05     generated 35968/37946  (17.8 blocks/s, ETA 1.8 min)\n"}
+,{"stream_name":"stdout","time":17245.920794637,"data":"--- 4.8 h elapsed\n"}
+,{"stream_name":"stdout","time":17245.920839669,"data":"  GPU 0: Loading weights: 100%|██████████| 197/197 [00:00\u003c00:00, 1246.26it/s]\n"}
+,{"stream_name":"stdout","time":17245.920846517,"data":"  GPU 1: 16:39:09     epoch 3/10  train_loss 1.967  val_ppl 37.34  (184s)\n"}
+,{"stream_name":"stdout","time":18145.920950134,"data":"--- 5.0 h elapsed\n"}
+,{"stream_name":"stdout","time":18145.920982188,"data":"  GPU 0: 16:55:02     generated 128/37946  (19.8 blocks/s, ETA 31.8 min)\n"}
+,{"stream_name":"stdout","time":18145.920988297,"data":"  GPU 1: 16:54:33     epoch 8/10  train_loss 1.656  val_ppl 41.24  (185s)\n"}
+,{"stream_name":"stdout","time":19045.921299914,"data":"--- 5.3 h elapsed\n"}
+,{"stream_name":"stdout","time":19045.921366093,"data":"  GPU 0: 17:10:04     generated 18048/37946  (19.9 blocks/s, ETA 16.7 min)\n"}
+,{"stream_name":"stdout","time":19045.921372388,"data":"  GPU 1: 17:10:41     generated 10368/37946  (17.8 blocks/s, ETA 25.8 min)\n"}
+,{"stream_name":"stdout","time":19945.928712439,"data":"--- 5.5 h elapsed\n"}
+,{"stream_name":"stdout","time":19945.928778894,"data":"  GPU 0: 17:25:08     generated 35968/37946  (19.8 blocks/s, ETA 1.7 min)\n"}
+,{"stream_name":"stdout","time":19945.928785141,"data":"  GPU 1: 17:25:05     generated 25728/37946  (17.8 blocks/s, ETA 11.4 min)\n"}
+,{"stream_name":"stdout","time":20845.925215939,"data":"--- 5.8 h elapsed\n"}
+,{"stream_name":"stdout","time":20845.925284503,"data":"  GPU 0: 17:39:22     epoch 4/5  train_loss 1.687  val_ppl 55.67  (163s)\n"}
+,{"stream_name":"stdout","time":20845.925291064,"data":"  GPU 1: 17:41:35     epoch 1/10  train_loss 2.165  val_ppl 37.93  (185s)\n"}
+,{"stream_name":"stdout","time":21745.924905781,"data":"--- 6.0 h elapsed\n"}
+,{"stream_name":"stdout","time":21745.92493586,"data":"  GPU 0: 17:55:18     generated 15488/37946  (19.8 blocks/s, ETA 18.9 min)\n"}
+,{"stream_name":"stdout","time":21745.924941006,"data":"  GPU 1: 17:53:54     epoch 5/10  train_loss 1.756  val_ppl 38.34  (185s)\n"}
+,{"stream_name":"stdout","time":22645.925842482,"data":"--- 6.3 h elapsed\n"}
+,{"stream_name":"stdout","time":22645.925877301,"data":"  GPU 0: 18:10:22     generated 33408/37946  (19.8 blocks/s, ETA 3.8 min)\n"}
+,{"stream_name":"stdout","time":22645.925882751,"data":"  GPU 1: 18:09:39     generated 128/37946  (17.8 blocks/s, ETA 35.3 min)\n"}
+,{"stream_name":"stdout","time":23545.926901632,"data":"--- 6.5 h elapsed\n"}
+,{"stream_name":"stdout","time":23545.926950749,"data":"  GPU 0: 18:26:40     epoch 4/5  train_loss 1.562  val_ppl 56.41  (163s)\n"}
+,{"stream_name":"stdout","time":23545.926956397,"data":"  GPU 1: 18:26:26     generated 18048/37946  (17.8 blocks/s, ETA 18.6 min)\n"}
+,{"stream_name":"stdout","time":24445.929107663,"data":"--- 6.8 h elapsed\n"}
+,{"stream_name":"stdout","time":24445.929140856,"data":"  GPU 0: 18:40:27     generated 12928/37946  (19.8 blocks/s, ETA 21.0 min)\n"}
+,{"stream_name":"stdout","time":24445.929155808,"data":"  GPU 1: 18:40:50     generated 33408/37946  (17.8 blocks/s, ETA 4.3 min)\n"}
+,{"stream_name":"stdout","time":25345.929315568,"data":"--- 7.0 h elapsed\n"}
+,{"stream_name":"stdout","time":25345.929345234,"data":"  GPU 0: 18:55:30     generated 30848/37946  (19.8 blocks/s, ETA 6.0 min)\n"}
+,{"stream_name":"stdout","time":25345.929350444,"data":"  GPU 1: 18:56:16     epoch 3/10  train_loss 1.781  val_ppl 38.22  (184s)\n"}
+,{"stream_name":"stdout","time":26245.930493327,"data":"--- 7.3 h elapsed\n"}
+,{"stream_name":"stdout","time":26245.930533837,"data":"  GPU 0: 19:11:17     epoch 3/5  train_loss 1.566  val_ppl 55.26  (163s)\n"}
+,{"stream_name":"stdout","time":26245.930539368,"data":"  GPU 1: 19:11:35     epoch 8/10  train_loss 1.487  val_ppl 42.24  (184s)\n"}
+,{"stream_name":"stdout","time":27145.930592114,"data":"--- 7.5 h elapsed\n"}
+,{"stream_name":"stdout","time":27145.930626199,"data":"  GPU 0: 19:16:55 [replace0_e5 seed0] done -\u003e runs_gpu0/replace0_e5/seed0/results.csv\n"}
+,{"stream_name":"stdout","time":27145.930631753,"data":"  GPU 1: 19:25:16     generated 7808/37946  (17.8 blocks/s, ETA 28.1 min)\n"}
+,{"stream_name":"stdout","time":28045.934576422,"data":"--- 7.8 h elapsed\n"}
+,{"stream_name":"stdout","time":28045.934637315,"data":"  GPU 0: 19:16:55 [replace0_e5 seed0] done -\u003e runs_gpu0/replace0_e5/seed0/results.csv\n"}
+,{"stream_name":"stdout","time":28045.934645988,"data":"  GPU 1: 19:39:39     generated 23168/37946  (17.8 blocks/s, ETA 13.8 min)\n"}
+,{"stream_name":"stdout","time":28945.935626788,"data":"--- 8.0 h elapsed\n"}
+,{"stream_name":"stdout","time":28945.93566679,"data":"  GPU 0: 19:16:55 [replace0_e5 seed0] done -\u003e runs_gpu0/replace0_e5/seed0/results.csv\n"}
+,{"stream_name":"stdout","time":28945.935671169,"data":"  GPU 1: Loading weights: 100%|██████████| 197/197 [00:00\u003c00:00, 1410.50it/s]\n"}
+,{"stream_name":"stdout","time":29845.934943556,"data":"--- 8.3 h elapsed\n"}
+,{"stream_name":"stdout","time":29845.934974607,"data":"  GPU 0: 19:16:55 [replace0_e5 seed0] done -\u003e runs_gpu0/replace0_e5/seed0/results.csv\n"}
+,{"stream_name":"stdout","time":29845.934980625,"data":"  GPU 1: 20:10:49     epoch 5/10  train_loss 1.574  val_ppl 39.05  (183s)\n"}
+,{"stream_name":"stdout","time":30745.937225316,"data":"--- 8.5 h elapsed\n"}
+,{"stream_name":"stdout","time":30745.93726137,"data":"  GPU 0: 19:16:55 [replace0_e5 seed0] done -\u003e runs_gpu0/replace0_e5/seed0/results.csv\n"}
+,{"stream_name":"stdout","time":30745.937265763,"data":"  GPU 1: 20:26:30     generated 128/37946  (17.9 blocks/s, ETA 35.1 min)\n"}
+,{"stream_name":"stdout","time":31645.940065706,"data":"--- 8.8 h elapsed\n"}
+,{"stream_name":"stdout","time":31645.940102301,"data":"  GPU 0: 19:16:55 [replace0_e5 seed0] done -\u003e runs_gpu0/replace0_e5/seed0/results.csv\n"}
+,{"stream_name":"stdout","time":31645.940108731,"data":"  GPU 1: 20:40:50     generated 15488/37946  (17.9 blocks/s, ETA 20.9 min)\n"}
+,{"stream_name":"stdout","time":32545.938678696,"data":"--- 9.0 h elapsed\n"}
+,{"stream_name":"stdout","time":32545.938715072,"data":"  GPU 0: 19:16:55 [replace0_e5 seed0] done -\u003e runs_gpu0/replace0_e5/seed0/results.csv\n"}
+,{"stream_name":"stdout","time":32545.938722147,"data":"  GPU 1: 20:55:09     generated 30848/37946  (17.9 blocks/s, ETA 6.6 min)\n"}
+,{"stream_name":"stdout","time":33445.940638235,"data":"--- 9.3 h elapsed\n"}
+,{"stream_name":"stdout","time":33445.940685827,"data":"  GPU 0: 19:16:55 [replace0_e5 seed0] done -\u003e runs_gpu0/replace0_e5/seed0/results.csv\n"}
+,{"stream_name":"stdout","time":33445.940693242,"data":"  GPU 1: 21:09:52     epoch 2/10  train_loss 1.666  val_ppl 37.75  (184s)\n"}
+,{"stream_name":"stdout","time":34345.940063624,"data":"--- 9.5 h elapsed\n"}
+,{"stream_name":"stdout","time":34345.940099915,"data":"  GPU 0: 19:16:55 [replace0_e5 seed0] done -\u003e runs_gpu0/replace0_e5/seed0/results.csv\n"}
+,{"stream_name":"stdout","time":34345.940105669,"data":"  GPU 1: 21:25:10     epoch 7/10  train_loss 1.361  val_ppl 41.73  (184s)\n"}
+,{"stream_name":"stdout","time":35245.942056445,"data":"--- 9.8 h elapsed\n"}
+,{"stream_name":"stdout","time":35245.94209842,"data":"  GPU 0: 19:16:55 [replace0_e5 seed0] done -\u003e runs_gpu0/replace0_e5/seed0/results.csv\n"}
+,{"stream_name":"stdout","time":35245.94210428,"data":"  GPU 1: 21:39:31     generated 5248/37946  (17.8 blocks/s, ETA 30.6 min)\n"}
+,{"stream_name":"stdout","time":36145.942261596,"data":"--- 10.0 h elapsed\n"}
+,{"stream_name":"stdout","time":36145.942293888,"data":"  GPU 0: 19:16:55 [replace0_e5 seed0] done -\u003e runs_gpu0/replace0_e5/seed0/results.csv\n"}
+,{"stream_name":"stdout","time":36145.942300139,"data":"  GPU 1: 21:56:12     generated 23168/37946  (17.9 blocks/s, ETA 13.8 min)\n"}
+,{"stream_name":"stdout","time":37045.942890865,"data":"--- 10.3 h elapsed\n"}
+,{"stream_name":"stdout","time":37045.942932692,"data":"  GPU 0: 19:16:55 [replace0_e5 seed0] done -\u003e runs_gpu0/replace0_e5/seed0/results.csv\n"}
+,{"stream_name":"stdout","time":37045.942939675,"data":"  GPU 1: 22:08:07     generated 35968/37946  (17.9 blocks/s, ETA 1.8 min)\n"}
+,{"stream_name":"stdout","time":37945.944473646,"data":"--- 10.5 h elapsed\n"}
+,{"stream_name":"stdout","time":37945.944514655,"data":"  GPU 0: 19:16:55 [replace0_e5 seed0] done -\u003e runs_gpu0/replace0_e5/seed0/results.csv\n"}
+,{"stream_name":"stdout","time":37945.944520313,"data":"  GPU 1: 22:24:11     epoch 4/10  train_loss 1.606  val_ppl 38.32  (184s)\n"}
+,{"stream_name":"stdout","time":38845.94582911,"data":"--- 10.8 h elapsed\n"}
+,{"stream_name":"stdout","time":38845.94586185,"data":"  GPU 0: 19:16:55 [replace0_e5 seed0] done -\u003e runs_gpu0/replace0_e5/seed0/results.csv\n"}
+,{"stream_name":"stdout","time":38845.945868825,"data":"  GPU 1: 22:39:24     epoch 9/10  train_loss 1.343  val_ppl 44.01  (182s)\n"}
+,{"stream_name":"stdout","time":39745.74771843,"data":"--- 11.0 h elapsed\n"}
+,{"stream_name":"stdout","time":39745.747762517,"data":"  GPU 0: 19:16:55 [replace0_e5 seed0] done -\u003e runs_gpu0/replace0_e5/seed0/results.csv\n"}
+,{"stream_name":"stdout","time":39745.747769881,"data":"  GPU 1: 22:42:42 [replace10_e10 seed0] done -\u003e runs_gpu1/replace10_e10/seed0/results.csv\n"}
+,{"stream_name":"stdout","time":39745.747774319,"data":"GPU 0 exit code 0\n"}
+,{"stream_name":"stdout","time":39745.747778605,"data":"GPU 1 exit code 0\n"}
+,{"stream_name":"stdout","time":39750.981407496,"data":"figures written to figures\n"}
+,{"stream_name":"stdout","time":39751.183639059,"data":"figures written to figures\n"}
+,{"stream_name":"stdout","time":39751.267468568,"data":"condition,model_gen,test_ppl_mean,test_ppl_std,n_seeds\n"}
+,{"stream_name":"stdout","time":39751.267530604,"data":"replace0_e5,0,33.983,0.0,1\n"}
+,{"stream_name":"stdout","time":39751.267538337,"data":"replace0_e5,1,61.91,0.0,1\n"}
+,{"stream_name":"stdout","time":39751.26754292,"data":"replace0_e5,2,53.852,0.0,1\n"}
+,{"stream_name":"stdout","time":39751.267547162,"data":"replace0_e5,3,52.482,0.0,1\n"}
+,{"stream_name":"stdout","time":39751.267551203,"data":"replace0_e5,4,52.849,0.0,1\n"}
+,{"stream_name":"stdout","time":39751.267555362,"data":"replace0_e5,5,53.367,0.0,1\n"}
+,{"stream_name":"stdout","time":39751.267560954,"data":"replace0_e5,6,53.758,0.0,1\n"}
+,{"stream_name":"stdout","time":39751.267568078,"data":"replace0_e5,7,53.162,0.0,1\n"}
+,{"stream_name":"stdout","time":39751.267579437,"data":"replace0_e5,8,53.802,0.0,1\n"}
+,{"stream_name":"stdout","time":39751.267581917,"data":"replace0_e5,9,54.05,0.0,1\n"}
+,{"stream_name":"stdout","time":39751.26758407,"data":"replace10_e10,0,33.983,0.0,1\n"}
+,{"stream_name":"stdout","time":39751.267586321,"data":"replace10_e10,1,40.723,0.0,1\n"}
+,{"stream_name":"stdout","time":39751.267588495,"data":"replace10_e10,2,38.264,0.0,1\n"}
+,{"stream_name":"stdout","time":39751.267590642,"data":"replace10_e10,3,37.206,0.0,1\n"}
+,{"stream_name":"stdout","time":39751.267592913,"data":"replace10_e10,4,36.806,0.0,1\n"}
+,{"stream_name":"stdout","time":39751.267596048,"data":"replace10_e10,5,36.809,0.0,1\n"}
+,{"stream_name":"stdout","time":39751.267611986,"data":"replace10_e10,6,37.52,0.0,1\n"}
+,{"stream_name":"stdout","time":39751.267615755,"data":"replace10_e10,7,37.019,0.0,1\n"}
+,{"stream_name":"stdout","time":39751.267619577,"data":"replace10_e10,8,37.267,0.0,1\n"}
+,{"stream_name":"stdout","time":39751.267623261,"data":"replace10_e10,9,37.121,0.0,1\n"}
+,{"stream_name":"stdout","time":39751.26762706,"data":"\n"}
+,{"stream_name":"stderr","time":39754.147520652,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":39754.147548568,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":39754.298983386,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":39754.29900809,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":39755.083999468,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":39755.162078197,"data":"[NbConvertApp] Writing 53480 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":39757.671882775,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":39758.252999166,"data":"[NbConvertApp] Writing 450934 bytes to __results__.html\n"}
+]
